@@ -3,9 +3,16 @@
   "type": "module",
   "version": "0.0.1",
   "engines": {
-    "node": "^24.13.x"
+    "node": "^26.15.x"
   },
-  "packageManager": "pnpm@10.23.0",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^26.15.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.29.0",
   "pnpm": {
     "overrides": {
       "yaml": ">=2.8.3"
