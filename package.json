@@ -13,15 +13,6 @@
     }
   },
   "packageManager": "pnpm@12.29.0",
-  "pnpm": {
-    "overrides": {
-      "yaml": ">=2.8.3"
-    },
-    "onlyBuiltDependencies": [
-      "sharp",
-      "esbuild"
-    ]
-  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
