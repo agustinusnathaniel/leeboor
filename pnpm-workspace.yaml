@@ -1,0 +1,12 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+
+overrides:
+  yaml: ">=2.8.3"
+# es-module-lexer 3.0.6 (published 2026-12-14T05:21Z) and prettier 3.10.3
+# (published 2026-12-14T03:00Z) were released the same day as this update;
+# exact-version excludes, remove once older than a day.
+minimumReleaseAgeExclude:
+  - "es-module-lexer@3.0.6"
+  - "prettier@3.10.3"
