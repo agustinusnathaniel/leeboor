@@ -4,9 +4,12 @@ allowBuilds:
 
 overrides:
   yaml: ">=2.8.3"
-# es-module-lexer 3.0.6 (published 2026-12-14T05:21Z) and prettier 3.10.3
-# (published 2026-12-14T03:00Z) were released the same day as this update;
+# enhanced-resolve 5.28.0 (published 2027-01-01T14:21Z), entities 9.0.1
+# (published 2027-01-01T17:34Z), and property-information 7.3.0
+# (published 2027-01-01T15:00Z) were released within a day of this update;
 # exact-version excludes, remove once older than a day.
+# Prior excludes es-module-lexer@3.0.6 and prettier@3.10.3 (2026-12-14) removed as stale.
 minimumReleaseAgeExclude:
-  - "es-module-lexer@3.0.6"
-  - "prettier@3.10.3"
+  - "enhanced-resolve@5.28.0"
+  - "entities@9.0.1"
+  - "property-information@7.3.0"
